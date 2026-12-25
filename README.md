@@ -22,7 +22,5 @@ CPU · Load average · CPU % · Memory · Swap · Disk `/` · Battery · Package
 
 git clone https://github.com/ayaytst3-boop/cowfetch.git
 cd cowfetch
-./install.sh          # 99% works
-# or
-bash install.sh       # works always
-
+./install.sh or use
+bash install.sh if script won't work
