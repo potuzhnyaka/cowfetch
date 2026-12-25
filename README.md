@@ -15,7 +15,7 @@ CPU · Load average · CPU % · Memory · Swap · Disk `/` · Battery · Package
 - 🌸 Gentoo-flavored palette (256-color ANSI, no extra crates).
 - ⚡ One binary, one dependency (`sysinfo`).
 - 🧩 Graceful: battery/packages are shown only if detected.
-- 📦 Install in one line: `cargo install --git https://github.com/<potuzhnyaka>/cowfetch`.
+- 📦 Install in one line: `cargo install --git https://github.com/<potuzhnyaka>/cowfetch`.(rust and cargo required)
 
 ## Other ways to Install
 ```
