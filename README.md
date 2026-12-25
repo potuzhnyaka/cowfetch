@@ -19,3 +19,10 @@ CPU · Load average · CPU % · Memory · Swap · Disk `/` · Battery · Package
 
 ```bash
 cowfetch
+
+## Install
+
+```bash
+git clone https://github.com/ayaytst3-boop/cowfetch.git
+cd cowfetch
+bash install.sh
