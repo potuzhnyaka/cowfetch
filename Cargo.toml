@@ -1,0 +1,12 @@
+
+[package]
+name = "cowfetch"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal system fetch in Gentoo pink with a cow"
+license = "MIT"
+repository = "https://github.com/<ayaytst3-boop>/cowfetch"
+keywords = ["fetch", "system", "cli", "gentoo", "cow"]
+categories = ["command-line-utilities"]
+[dependencies]
+sysinfo = "0.32"
