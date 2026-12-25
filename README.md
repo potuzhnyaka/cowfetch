@@ -18,9 +18,16 @@ CPU · Load average · CPU % · Memory · Swap · Disk `/` · Battery · Package
 - 📦 Install in one line: `cargo install --git https://github.com/<you>/cowfetch`.
 
 ## Install
-
-
+```
 git clone https://github.com/ayaytst3-boop/cowfetch.git
+```
+```bash
 cd cowfetch
-./install.sh or use
+./install.sh 
+```
+# or use
+
+```bash
+
 bash install.sh if script won't work
+```
