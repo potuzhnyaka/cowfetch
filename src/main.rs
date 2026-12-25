@@ -193,7 +193,7 @@ fn main() {
         info.push(row("Packages", &format!("{n} ({mgr})")));
     }
 
-    // ─── idk ───
+    // ─── idfk ───
     let lines = logo_colored.len().max(info.len());
     for i in 0..lines {
         let l = logo_colored.get(i).map(String::as_str).unwrap_or(&blank);
