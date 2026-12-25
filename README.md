@@ -17,7 +17,7 @@ CPU · Load average · CPU % · Memory · Swap · Disk `/` · Battery · Package
 - 🧩 Graceful: battery/packages are shown only if detected.
 - 📦 Install in one line: `cargo install --git https://github.com/<potuzhnyaka>/cowfetch`.
 
-## Install
+## Other ways to Install
 ```
 git clone https://github.com/potuzhnyaka/cowfetch.git
 ```
