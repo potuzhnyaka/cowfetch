@@ -29,5 +29,7 @@ cd cowfetch
 
 ```bash
 
-bash install.sh if script won't work
+bash install.sh 
 ```
+if script won't work
+
